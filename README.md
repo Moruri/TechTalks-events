@@ -9,17 +9,19 @@ Here you will find a list of all of the talks I have given in conferences and Me
 
 Multi-Agent Architecture with A2A Protocol on Agent Runtime and ADK Integration                        
 DevFest Rift Valley 2026  • 24 October 2026
-[Session ](https://codelabs.developers.google.com/adk-a2a-agent-runtime#0) [See Event](https://gdgeldoret.com/schedule)
+[Session ](https://codelabs.developers.google.com/adk-a2a-agent-runtime#0)  
+[See Event](https://gdgeldoret.com/schedule)
 
 
 Building Multi-Agent Systems and Enterprise Integrations.                        
 Build with Google AI GDG DeKUT  • 13 Oct 2026
-[Session ](https://codelabs.developers.google.com/codelabs/production-ready-ai-roadshow/1-building-a-multi-agent-system/building-a-multi-agent-system#0) [See Event](https://gdg.community.dev/events/details/google-gdg-on-campus-dedan-kimathi-university-of-technology-nyeri-kenya-presents-build-with-google-ai-study-sprint-edition-2/cohost-gdg-on-campus-dedan-kimathi-university-of-technology-nyeri-kenya/) 
+[Session ](https://codelabs.developers.google.com/codelabs/production-ready-ai-roadshow/1-building-a-multi-agent-system/building-a-multi-agent-system#0)
+[See Event](https://gdg.community.dev/events/details/google-gdg-on-campus-dedan-kimathi-university-of-technology-nyeri-kenya-presents-build-with-google-ai-study-sprint-edition-2/cohost-gdg-on-campus-dedan-kimathi-university-of-technology-nyeri-kenya/) 
 
 
 Mastering Deep Learning: One Python Script at a Time.                        
 PyCon Africa • 11 October 2026
-[Session ](https://lnkd.in/p/dDethnT9)  [See Event](https://africa.pycon.org/2026/speakers/aOkzyVp/)
+[Session ](https://lnkd.in/p/dDethnT9)     [See Event](https://africa.pycon.org/2026/speakers/aOkzyVp/)
 
 
 Deploy a RAG AI Agent in Streamlit using Google ADK and Cloud Run.                         
@@ -30,6 +32,7 @@ GDE Prep Session   • 20 August 2026
 Governing Agentic Workloads with Agent Gateway on Gemini Enterprise Agent Platform.                        
 Google IO Pwani 2026 !  • 1 August 2026
 [See Event ](https://gdg.community.dev/events/details/google-gdg-pwani-presents-google-io-extended-pwani-2026/)  
+
 [Session Code Lab ](https://codelabs.developers.google.com/cloudnet-agent-gateway#0)
 
 
